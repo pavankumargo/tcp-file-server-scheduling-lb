@@ -1,0 +1,2 @@
+server: listening on 127.0.0.1:9002 sched=fcfs threads=4 file=results/b13_inflight/run/backend2/served p=1
+server: shutdown complete. 8119 requests served, A14 fired 0 times. metrics -> results/b13_inflight/run/backend2/metrics.csv

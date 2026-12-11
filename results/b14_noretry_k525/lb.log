@@ -1,0 +1,7 @@
+lb: listening on 127.0.0.1:8000 algo=inflight retry=off health_interval=1000ms backends=4
+lb: shutdown complete. per-backend forwarded counts:
+  127.0.0.1:9001   forwarded=13201 completed=13201 failed=0
+  127.0.0.1:9002   forwarded=7147 completed=7144 failed=563
+  127.0.0.1:9003   forwarded=13021 completed=13020 failed=0
+  127.0.0.1:9004   forwarded=9032 completed=9032 failed=0
+  total forwarded=42401

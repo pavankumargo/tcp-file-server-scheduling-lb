@@ -1,0 +1,3 @@
+load: seeding 4 files...
+load: issuing 30000 requests across 16 threads (closed-loop)
+load: done. All metrics are in the server's CSV.

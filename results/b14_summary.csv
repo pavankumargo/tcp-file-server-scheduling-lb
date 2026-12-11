@@ -1,0 +1,10 @@
+trial,mode,algo,valid,victim_last_depth,min_last_depth,stale_min_k,predicted_share_if_probe,victim_share_in_window,kill_phase_s,detect_s,detect_over_interval,failed_lb_view,failed_client_view,failures_by_outcome,last_failure_after_kill_s,reenter_probe_s,first_dispatch_after_restart_s,requests_logged,kill_at_s,load_s
+b14_noretry,noretry,inflight,True,0,0,3,0.333,0.31,0.208,0.799,0.8,806,806,{'err_backend_fail': 806},0.814,0.783,0.789,42519,5.01,17.06
+b14_noretry_k525,noretry,inflight,True,0,0,3,0.333,0.313,0.464,0.533,0.53,563,563,{'err_backend_fail': 563},0.533,0.53,0.541,42506,5.27,17.33
+b14_noretry_k55,noretry,inflight,True,0,0,4,0.25,0.464,0.718,0.274,0.27,458,458,{'err_backend_fail': 458},0.275,0.26,0.275,38675,5.53,17.58
+b14_noretry_k575,noretry,inflight,True,0,0,3,0.333,0.182,0.965,0.031,0.03,38,38,{'err_backend_fail': 38},0.057,1.032,1.039,39248,5.77,17.82
+b14_noretry_probe,noretry,probe,True,0,0,3,0.333,0.335,0.246,0.765,0.76,693,693,{'err_backend_fail': 693},0.773,0.749,0.756,37262,5.04,17.1
+b14_noretry_probe_k525,noretry,probe,True,1,0,0,0.0,0.0,0.467,0.53,0.53,0,0,{},,0.532,0.534,36459,5.27,17.29
+b14_noretry_probe_k55,noretry,probe,True,0,0,3,0.333,0.332,0.712,0.284,0.28,297,297,{'err_backend_fail': 297},0.294,0.279,0.282,35063,5.52,17.57
+b14_noretry_probe_k575,noretry,probe,True,1,0,0,0.0,0.0,0.969,0.028,0.03,0,0,{},,0.02,0.024,38526,5.77,17.8
+b14_retry,retry,inflight,True,0,0,3,0.333,0.001,0.205,0.788,0.79,1,1,{'closed_midstream': 1},0.014,0.781,0.784,39530,5.01,17.1

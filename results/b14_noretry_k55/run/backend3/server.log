@@ -1,0 +1,2 @@
+server: listening on 127.0.0.1:9003 sched=fcfs threads=4 file=results/b14_noretry_k55/run/backend3/served p=1
+server: shutdown complete. 11997 requests served, A14 fired 0 times. metrics -> results/b14_noretry_k55/run/backend3/metrics.csv

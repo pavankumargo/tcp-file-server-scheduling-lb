@@ -1,0 +1,2 @@
+{ "server": { "ip": "127.0.0.1", "port": 9001,
+              "server_threads": 4, "client_threads": 8 } }
