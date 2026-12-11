@@ -1,13 +1,9 @@
-# Assignment 2, Part B — Load Balancer
-
 A health-checked, protocol-aware TCP load balancer (`lb`) in front of four
 unmodified Part A servers, with two state-based selection algorithms
 (plus a round-robin baseline), a health log, a per-request log, and an
 optional retry mode used in the fault-injection experiment.
 
-`src/server.cpp`, `src/client.cpp`, `src/common.hpp` and `src/json.hpp` are
-**byte-for-byte the Part A sources** (the Part A server already answers
-`HEALTH` out of band, A5/B8). The only new source file is `src/lb.cpp`.
+
 
 ## Build
 
